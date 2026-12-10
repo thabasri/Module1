@@ -13,6 +13,22 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+```python
+a = int(input("Enter a number: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
+
 ## Output
+
+```text
+Enter a number: 14
+EVEN
+```
+
+![Question-5.py Output](screenshots/Question-5.png)
 
 ## Result
